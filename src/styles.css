@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "./forge.css";
+
+@theme {
+  --color-ink: #172447;
+  --color-muted: #495672;
+  --color-cobalt: #2649ad;
+  --color-lagoon: #354f95;
+  --color-accent: #c63578;
+  --color-blush: #ffacd2;
+  --color-paper: #fafbff;
+  --color-line: #d6deef;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}

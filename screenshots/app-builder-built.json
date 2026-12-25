@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Venice Forge",
+      "hasCanvas": false,
+      "bodyTextLen": 2267,
+      "bodyTextHash": "cb12eb6e6ef13617f1a5a878ddd14f3796bbce413fafd404cf7c24ea81a5a706",
+      "bodyTextPrefix": "Venice Forge Features Demo Media studio API & pricing GitHub Loc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Venice Forge",
+      "hasCanvas": false,
+      "bodyTextLen": 2267,
+      "bodyTextHash": "cb12eb6e6ef13617f1a5a878ddd14f3796bbce413fafd404cf7c24ea81a5a706",
+      "bodyTextPrefix": "Venice Forge Features Demo Media studio API & pricing GitHub Loc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

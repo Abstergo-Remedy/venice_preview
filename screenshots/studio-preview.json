@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/studio",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Venice Media Studio",
+      "hasCanvas": false,
+      "bodyTextLen": 1227,
+      "bodyTextHash": "d0d19536ab897ff343e569a9a05740c4c56427204e70849628826d0eb7241c6e",
+      "bodyTextPrefix": "V Venice Media Studio IMAGES · VIDEO · REMIX · UPSCALE Forge Con",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/studio-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Venice Media Studio",
+      "hasCanvas": false,
+      "bodyTextLen": 1194,
+      "bodyTextHash": "f1fc0d5a212b0ff56049c738c02c2b2f421393cb82eb8042bae1777a68716b3f",
+      "bodyTextPrefix": "V Venice Media Studio Forge Connect Venice Settings IMAGE Image ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/studio-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/studio-preview.json"
+}
